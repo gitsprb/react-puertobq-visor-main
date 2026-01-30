@@ -1,0 +1,37 @@
+{
+  "name": "puerto-visor",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@feathersjs/client": "^3.5.5",
+    "@feathersjs/socketio-client": "feathersjs/socketio-client",
+    "antd": "^3.8.1",
+    "bootstrap": "^4.1.3",
+    "lodash": "^4.17.20",
+    "react": "^16.13.1",
+    "react-dom": "^16.13.1",
+    "react-jss": "^10.4.0",
+    "react-scripts": "^3.4.3",
+    "react-select": "^3.1.0",
+    "socket.io-client": "^2.1.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject",
+    "build:eme": "react-scripts build"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

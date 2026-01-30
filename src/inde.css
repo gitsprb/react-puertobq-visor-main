@@ -1,0 +1,198 @@
+@import "~antd/dist/antd.css";
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: #162e50;
+}
+
+* {
+  color: white;
+  font-family: "Helvetica Neue", "Montserrat", sans-serif;
+  font-weight: 300;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+.appBackground {
+  background-image: url("./assets/images/bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.gradientBackground {
+  background-color: rgba(3, 0, 40, 0.39);
+}
+
+.fullSize {
+  height: 100%;
+  width: 100%;
+}
+
+.contentBackground {
+  background-color: rgba(15, 13, 51, 0.25);
+  min-height: 212px;
+}
+
+.contentBackground2 {
+  background-color: rgba(15, 30, 65, 1);
+  padding: 10px 0;
+}
+
+.ant-table-tbody .ant-table-row {
+  background-color: rgb(15, 30, 65);
+}
+
+
+.home_table .ant-table-tbody .ant-table-row {
+  height: 100px !important ;
+  
+}
+
+.ant-table-row {
+  border-radius: 0 !important;
+}
+
+td:first-of-type {
+  padding: 0%;
+  overflow: hidden;
+}
+
+td:last-of-type {
+  overflow: hidden;
+}
+
+.hugeText {
+  font-size: 18px;
+  margin-right: 5px;
+}
+
+.rounded {
+  border-radius: 14px;
+}
+
+.ant-table-thead th {
+  background-color: transparent !important;
+}
+
+.ant-table-thead span {
+  color: white !important;
+  font-size: 18px;
+}
+
+.ant-table-thead th:first-of-type span
+/* .ant-table-thead th:nth-child(3) span */ {
+  width: 100%;
+  display: block;
+}
+
+table * {
+  border: none !important;
+}
+
+table {
+  border-spacing: 0px 5px !important;
+}
+
+.colorGray {
+  color: #bebebe !important;
+}
+.colorGold {
+  color: #f5a623 !important;
+}
+
+.colorRed {
+  color: #f6244c !important;
+}
+
+.colorGreen {
+  color: #35c784 !important;
+}
+
+.roundImgContainer {
+  height: 50px;
+  width: 50px;
+  border-radius: 100%;
+  overflow: hidden;
+  padding: 5px;
+  background-color: #fff;
+}
+
+.roundImgContainer img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+
+td {
+  font-size: 14px !important;
+}
+
+tr:hover td {
+  background-color: #002c58 !important;
+}
+
+.ant-modal-footer {
+  display: none !important;
+}
+
+.ant-modal-close-x::before {
+  color: #162e50;
+}
+
+/* .ant-modal-content {
+  background-color: transparent;
+} */
+
+.ant-modal-content * {
+  color: #162e50;
+}
+
+.ant-modal-content img {
+  height: 50px;
+  width: 50px;
+}
+
+.calc {
+  width: calc(100% - 55px);
+}
+
+table *,
+.types {
+  font-size: 18px !important;
+}
+
+.types {
+  height: 100px;
+}
+
+.equipement-text {
+  margin: 0;
+  font-weight: 500;
+}
+
+.sympton-text {
+  margin: 0;
+}
+
+.time-text {
+  margin: 0;
+}
+
+.ant-table-tbody > tr > td,
+.ant-table-thead > tr > th {
+  padding: 5px !important;
+}
+
+.ant-table-thead > tr > th {
+  padding: 0px !important;
+}
+
+.modal-0-2-9 > .ant-modal-content > .ant-modal-close > .ant-modal-close-x::before {
+  color: white;
+}
